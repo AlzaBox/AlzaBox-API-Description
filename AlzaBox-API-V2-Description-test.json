@@ -3407,6 +3407,12 @@
               "$ref": "#/components/schemas/CreateReservationNextReservationTime"
             },
             "description": "Next reservation times"
+          },
+          "returnGroup": {
+            "type": "string",
+            "description": "Group of returning reservation. Defines which couriers are allowed to pick up the reservation.",
+            "nullable": true,
+            "example": "Return Group"
           }
         },
         "additionalProperties": false,
