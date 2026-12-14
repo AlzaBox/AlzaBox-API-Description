@@ -875,7 +875,8 @@
                 "flowType",
                 "prereservationExpirationDate",
                 "nextReservationTimes",
-                "maxDeliveryHeight"
+                "maxDeliveryHeight",
+                "returnGroup"
               ]
             },
             "example": [
@@ -885,7 +886,8 @@
               "flowType",
               "prereservationExpirationDate",
               "nextReservationTimes",
-              "maxDeliveryHeight"
+              "maxDeliveryHeight",
+              "returnGroup"
             ]
           }
         ],
@@ -1203,7 +1205,8 @@
                 "flowType",
                 "prereservationExpirationDate",
                 "nextReservationTimes",
-                "maxDeliveryHeight"
+                "maxDeliveryHeight",
+                "returnGroup"
               ]
             },
             "example": [
@@ -1213,7 +1216,8 @@
               "flowType",
               "prereservationExpirationDate",
               "nextReservationTimes",
-              "maxDeliveryHeight"
+              "maxDeliveryHeight",
+              "returnGroup"
             ]
           }
         ],
