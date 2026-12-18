@@ -875,7 +875,8 @@
                 "flowType",
                 "prereservationExpirationDate",
                 "nextReservationTimes",
-                "maxDeliveryHeight"
+                "maxDeliveryHeight",
+                "returnGroup"
               ]
             },
             "example": [
@@ -885,7 +886,8 @@
               "flowType",
               "prereservationExpirationDate",
               "nextReservationTimes",
-              "maxDeliveryHeight"
+              "maxDeliveryHeight",
+              "returnGroup"
             ]
           }
         ],
@@ -1205,7 +1207,8 @@
                 "flowType",
                 "prereservationExpirationDate",
                 "nextReservationTimes",
-                "maxDeliveryHeight"
+                "maxDeliveryHeight",
+                "returnGroup"
               ]
             },
             "example": [
@@ -1215,7 +1218,8 @@
               "flowType",
               "prereservationExpirationDate",
               "nextReservationTimes",
-              "maxDeliveryHeight"
+              "maxDeliveryHeight",
+              "returnGroup"
             ]
           }
         ],
@@ -1865,6 +1869,13 @@
               "$ref": "#/components/schemas/CreateReservationNextReservationTime"
             },
             "description": "Next reservation times - if reservation fails for \r\nKonzole.ParcelLockersConnector.ApiModel.WriteModel.Reservations.Inputs.V2.CreateReservationAttributesV2.StartReservationDate \r\n(and Konzole.ParcelLockersConnector.ApiModel.WriteModel.Reservations.Inputs.V2.CreateReservationAttributesV2.ExpirationDate)\r\nthen the values here shall be used for reservation retry"
+          },
+          "returnGroup": {
+            "maxLength": 100,
+            "type": "string",
+            "description": "Group of returning reservation. Defines which couriers are allowed to pick up the reservation.",
+            "nullable": true,
+            "example": "Return Group"
           }
         },
         "additionalProperties": false,
@@ -2810,6 +2821,13 @@
             "description": "Maximal delivery height for the parcel in centimeters.",
             "format": "int32",
             "nullable": true
+          },
+          "returnGroup": {
+            "maxLength": 100,
+            "type": "string",
+            "description": "Group of returning reservation. Defines which couriers are allowed to pick up the reservation.",
+            "nullable": true,
+            "example": "Return Group"
           }
         },
         "additionalProperties": false,
@@ -3409,6 +3427,13 @@
               "$ref": "#/components/schemas/CreateReservationNextReservationTime"
             },
             "description": "Next reservation times"
+          },
+          "returnGroup": {
+            "maxLength": 100,
+            "type": "string",
+            "description": "Group of returning reservation. Defines which couriers are allowed to pick up the reservation.",
+            "nullable": true,
+            "example": "Return Group"
           }
         },
         "additionalProperties": false,
